@@ -51,3 +51,4 @@ temp/
 # Local Python importer environment
 .venv/
 __pycache__/
+.env*
